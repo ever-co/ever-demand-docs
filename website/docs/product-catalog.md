@@ -2,7 +2,7 @@
 id: product-catalog
 title: Product Catalog and Store Inventory
 sidebar_label: Product Catalog
-sidebar_position: 1.6
+sidebar_position: 1.7
 ---
 
 # Product Catalog and Store Inventory
@@ -63,7 +63,7 @@ Open **Stores**, select a store and switch to its **Products** tab. The table sh
 Choose how the products enter the store:
 
 - **Select from Products Catalog**, to reuse products that already exist;
-- **Create New Product**, to describe a new product on the spot.
+- **Create new Product**, to describe a new product on the spot.
 
 ![Add Products to Store: how to add](/admin/store_products/add_prod1.png)
 
