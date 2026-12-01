@@ -43,11 +43,11 @@ The pop-up differs by mode:
 
   ![Delivery order pop-up](/shop/mobile/order/delivery_popup1.png)
 
-- **Takeaway.** It shows the store name, the store address and the store phone number. It also shows a map from the customer to the store. The buttons are **Undo**, **I'm here** (the customer has arrived at the store) and **Pay with Card**.
+- **Takeaway.** It shows the store name, the store address and the store phone number. It also shows a map from the customer to the store. The buttons are **Undo**, **I'm here** (the customer has arrived at the store) and, when the store has card payments enabled, **Pay with Card**.
 
   ![Takeaway order pop-up](/shop/mobile/order/takeaway_popup.png)
 
-After **I'm here**, the screen shows the ordered product with a QR code and the order number (for example `#01282019-9`). The customer shows it at the store to identify the order. Orders placed inside a store instead offer **Show Products** and **Show QR Code** to switch between the two.
+After **I'm here**, the screen shows the ordered product with a QR code and the order number (for example `#01282019-9`). In the pop-up layout, **Show Products** and **Show QR Code** switch between the two. The customer shows the code at the store to identify the order. Orders placed inside a store show **Got It!** instead of **I'm here**.
 
 ![Takeaway pop-up with the QR code and order number](/shop/mobile/order/takeaway_popup_barcode.png)
 
@@ -62,9 +62,9 @@ Tap **Pay with Card** in the order pop-up. A card form opens with:
 - the product name and description;
 - an **Email** field;
 - a **Card** field, where the customer enters the card number, expiry date (MM / YY) and CVC;
-- a **Pay** button that shows the currency and the exact amount, for example *Pay ILS ₪84.00*, and a **Cancel** button.
+- a **Pay** button that shows the amount to charge, for example *Pay $10.00*, and a **Cancel** button.
 
-If the customer has a saved card, the button reads **Pay with \*1234** (the last four digits) and charges that card. Once the order is paid, the button shows **Paid**.
+If the customer has a saved card, the button reads **Pay with \*1234** (the last four digits) and charges that card. Once a delivery order is paid, the button shows **Paid**. On a takeaway order it disappears.
 
 ![Card payment form](/shop/mobile/order/pay_cc_stripe.png)
 
@@ -89,7 +89,7 @@ If the card is declined or the charge fails, the app shows **Payment failed. Ple
 
 ### If the store cannot process the order
 
-**Processing Went Wrong! Please try again.** is not a payment error. It appears when the store could not prepare the order. The pop-up then shows only an **Ok** button, which closes it.
+**Processing Went Wrong! Please try again.** is not a payment error. It appears when the store could not prepare the order. The pop-up then shows only an **Ok** button. **Ok** closes the pop-up and cancels the order, and a card payment is refunded.
 
 ![Processing went wrong message](/shop/mobile/order/failed.png)
 
